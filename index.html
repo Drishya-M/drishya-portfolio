@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drishya M | Portfolio</title>
+    <meta name="description" content="Drishya M - MCA Student & Aspiring Software Developer. Portfolio showcasing Python, Android & Web Development projects.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+.social-icons {
+  margin: 20px 0;
+  display: flex;
+  gap: 15px;
+  justify-content: flex-start; 
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 2px solid #0d6efd; 
+  border-radius: 50%;
+  color: #0d6efd; 
+  font-size: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #0d6efd; 
+  color: #fff;
+  transform: translateY(-3px);
+}
+    </style>
+</head>
+    <body data-bs-spy="scroll" data-bs-target="#navbarNav"data-bs-offset="70">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">DRISHYA M</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle ms-3" onclick="toggleTheme()">
+                    <span id="themeIcon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Home Page -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+           
+<h1 class="display-1">Hi, I'm <span id="typed-name"></span></h1>
+            <p class="lead">MCA Student | Aspiring Software Developer | Python and Android</p>
+            <a href="#about" class="btn btn-outline-light btn-lg mt-3">Explore My Work</a>
+        </div>
+    </section>
+
+    <!-- 2. About Me -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">About Me</h2>
+            <div class="row align-items-center mt-5">
+                <div class="col-md-4 text-center">
+                    <!-- NINNA PHOTO: images folder nalli profile.jpg antha haaki -->
+                    <img src="my_photo.jpg" alt="Drishya M Profile" class="profile-img">
+                </div>
+                <div class="col-md-8">
+                    <p class="about-text">
+                       I am an MCA student passionate about web development. I enjoy creating responsive and user-friendly websites. I am currently learning front-end technologies like HTML, CSS, JavaScript, and Bootstrap to improve my development skills.
+                    </p>
+                    <div class="mt-4">
+    <p><strong>Name:</strong> Drishya M</p>
+    <p><strong>Email:</strong> 
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=drishyamundodi7@gmail.com" target="_blank" style="color: #0d6efd; text-decoration: none;">
+        drishyamundodi7@gmail.com
+    </a>
+</p>
+    <p><strong>Course:</strong> Masters of Computer Applications</p>
+    <p><strong>Location:</strong> Puttur, Karnataka, India</p>
+    <a href="resume.pdf" download class="btn btn-primary mt-2">Download Resume</a>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Education Details -->
+    <section id="education" class="section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title text-center">Education</h2>
+            <div class="timeline mt-5">
+                <div class="timeline-item">
+                    <h4>Master of Computer Applications</h4>
+                    <p class="text-accent">2026-2027 | Current</p>
+                    <p>St Philomena College(Autonomous) Puttur</p>
+                    <p>Specialization: Pattern Recognition</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>Bachelor of Computer Application</h4>
+                    <p class="text-accent">2023 - 2025</p>
+                    <p>St Philomena College(Autonomous) Puttur</p>
+                    <p>Percentage: 80%</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>Pre University College</h4>
+                    <p class="text-accent">2021-2022</p>
+                    <p>St Philomena PU College, Puttur</p>
+                    <p>Percentage: 93%</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>SSLC - 10th Standard</h4>
+                    <p class="text-accent">2020</p>
+                    <p>St. Victor's girls' High School, Puttur</p>
+                    <p>Percentage: 85%</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Skills -->
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-center">Skills</h2>
+            <div class="row mt-5">
+                <div class="col-md-6">
+                    <h5>HTML5 & CSS3</h5>
+<div class="progress mb-4"><div class="progress-bar" style="--target-width: 90%">90%</div></div>
+<h5>JavaScript</h5>
+<div class="progress mb-4"><div class="progress-bar" style="--target-width: 85%">85%</div></div>
+<h5>C++</h5>
+<div class="progress mb-4"><div class="progress-bar" style="--target-width: 60%">60%</div></div>
+</div>
+<div class="col-md-6">
+<h5>Python</h5>
+<div class="progress mb-4"><div class="progress-bar" style="--target-width: 80%">80%</div></div>
+<h5>Android Development</h5>
+<div class="progress mb-4"><div class="progress-bar" style="--target-width: 75%">75%</div></div>
+<h5>MySQL</h5>
+<div class="progress mb-4"><div class="progress-bar" style="--target-width: 70%">70%</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- 5. Projects -->
+<section id="projects" class="section-padding bg-alt">
+    <div class="container">
+        <h2 class="section-title text-center">Projects</h2>
+        <div class="row mt-5 justify-content-center">
+            
+            <!-- Project 1: Cafe Management System -->
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card project-card h-100">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?q=80&w=2070" class="card-img-top" alt="Cafe Management">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-accent">Cafe Management System</h5>
+                        <p class="card-text">A PHP and MySQL-based web app to manage cafe orders, billing, and inventory. Developed as an academic project.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">PHP</span>
+                            <span class="badge bg-secondary">MySQL</span>
+                            <span class="badge bg-warning text-dark">HTML</span>
+                            <span class="badge bg-info text-dark">CSS</span>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Drishya-M/Cafe-Management-System" class="btn btn-outline-primary btn-sm w-100" target="_blank">
+                                <i class="fab fa-github me-2"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card project-card h-100">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" class="card-img-top" alt="Portfolio Website">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-accent">Portfolio Website</h5>
+                        <p class="card-text">Responsive personal portfolio built with HTML, CSS, JS, and Bootstrap. Features dark mode and smooth animations. Currently developing.</p>
+                        <div class="mb-3">
+                            <span class="badge bg-danger">HTML</span>
+                            <span class="badge bg-info text-dark">CSS</span>
+                            <span class="badge bg-warning text-dark">JavaScript</span>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Drishya-M" class="btn btn-outline-primary btn-sm w-100" target="_blank">
+                                <i class="fab fa-github me-2"></i>View on GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- 6. Achievements/Certifications -->
+<section id="achievements" class="section-padding">
+    <div class="container">
+        <h2 class="section-title text-center">Achievements & Certifications</h2>
+        <div class="row mt-5 justify-content-center">
+            
+            <!-- Certificate 1 -->
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card project-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-accent">🏆 MongoDB CRUD Operations</h5>
+                        <!-- text-muted tegedu, style haakide -->
+                        <p class="card-text" style="color: #0d6efd; font-weight: 500;">Certificate of Completion | 2025</p>
+                        <p class="card-text">Completed comprehensive training on MongoDB database operations including Create, Read, Update, Delete.</p>
+                        <div class="mt-auto">
+                            <a href="mongodb.pdf" class="btn btn-outline-primary btn-sm w-100" target="_blank">
+                                <i class="fas fa-file-pdf me-2"></i>View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card project-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-accent">📜 Cybersecurity & Digital Forensics</h5>
+                        <p class="card-text" style="color: #0d6efd; font-weight: 500;">Training Workshop | 2026</p>
+                        <p class="card-text">Two-day intensive workshop on cybersecurity fundamentals and digital forensics techniques.</p>
+                        <div class="mt-auto">
+                            <a href="Taflor.pdf" class="btn btn-outline-primary btn-sm w-100" target="_blank">
+                                <i class="fas fa-file-pdf me-2"></i>View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card project-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-accent">📜 Introduction to Machine Learning</h5>
+                        <p class="card-text" style="color: #0d6efd; font-weight: 500;">Microsoft Certification | 2026</p>
+                        <p class="card-text">Learned core ML concepts, algorithms, and practical implementation using Python.</p>
+                        <div class="mt-auto">
+                            <a href="AI.pdf" class="btn btn-outline-primary btn-sm w-100" target="_blank">
+                                <i class="fas fa-file-pdf me-2"></i>View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-5 mb-4">
+                <div class="card project-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-accent">🥇 WordPress Web App Development</h5>
+                        <p class="card-text" style="color: #0d6efd; font-weight: 500;">Two-Day Intensive Training Program</p>
+                        <p class="card-text">Hands-on training in WordPress theme development and custom web application creation.</p>
+                        <div class="mt-auto">
+                            <a href="Drishya_M.pdf" class="btn btn-outline-primary btn-sm w-100" target="_blank">
+                                <i class="fas fa-file-pdf me-2"></i>View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+   
+<!-- Contact Information -->
+<section id="contact" class="section-padding bg-alt">
+    <div class="container">
+        <h2 class="section-title text-center">Contact Me</h2>
+        <div class="row mt-5">
+            
+            <div class="col-md-6">
+                <div class="contact-info text-start">
+                    <h4>Get In Touch</h4>
+                    <!-- Email: Icon tegedu, text ge link haakide -->
+                    <p>📧 <strong>Email:</strong> 
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=drishyamundodi7@gmail.com" target="_blank" style="color: #0d6efd; text-decoration: none;">
+                            drishyamundodi7@gmail.com
+                        </a>
+                    </p>
+                    <p>📱 <strong>Phone:</strong> +91 9745294751</p>
+                    <p>📍 <strong>Location:</strong> Mangalore, Karnataka, India</p>
+                    
+                    <!-- Social Icons - Gmail icon tegedakide -->
+                    <div class="social-icons mt-3">
+                      <a href="https://github.com/Drishya-M" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                      </a>
+                      <a href="https://www.linkedin.com/in/drishya-m" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                      </a>
+                      <a href="https://www.instagram.com/__drish___ya___" target="_blank" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                      </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <form class="contact-form" action="https://formsubmit.co/drishyamundodi7@gmail.com" method="POST">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_subject" value="New Message from Portfolio">
+    <div class="mb-3">
+        <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+    </div>
+    <div class="mb-3">
+        <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+    </div>
+    <div class="mb-3">
+        <textarea name="message" class="form-control" rows="4" placeholder="Your Message" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+</form>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+        <p>@ 2026 Drishya M. All Rights Reserved. | Built with HTML, CSS & Javascript</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
